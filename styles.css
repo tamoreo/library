@@ -1,0 +1,185 @@
+body {
+  background-color: #edebf3;
+  color: #000;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #6b7280;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  z-index: 10;
+}
+
+h1 {
+  text-shadow: 0 2px 8px #f0f0f0ce;
+}
+
+button {
+  background-color: #22c55e;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 0.5em 1em;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 2px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content:empty::before {
+  content: "No books yet. Click “Add Book” to get started!";
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.card {
+  background-color: #6b7280;
+  border-radius: 4px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(184, 183, 183, 0.15);
+  border-left: 5px solid #10cf30;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-shadow: 2px 2px 8px #f0f0f0ce;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px #00000026;
+}
+
+.card h2,
+.card h3,
+.card-title {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.card-actions button {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.remove-btn {
+  background-color: #dc2626;
+}
+
+.remove-btn:hover {
+  background-color: #991515;
+}
+
+.read-btn {
+  background-color: #27b913;
+}
+
+.read-btn:hover {
+  background-color: #3b965c;
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 0.75rem 1rem;
+  }
+
+  .content {
+    padding: 1rem;
+  }
+}
+
+dialog {
+  margin: auto;
+  border: none;
+  border-radius: 6px;
+  padding: 1.5rem 2rem;
+  width: min(420px, 90vw);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+#book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#book-form h2 {
+  margin-bottom: 0.5rem;
+}
+
+#book-form label {
+  font-size: 0.9rem;
+}
+
+#book-form input[type="text"],
+#book-form input[type="number"] {
+  padding: 0.6em 0.8em;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+#book-form input:focus {
+  outline: none;
+  border-color: #6b7280;
+}
+
+#book-form .checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  color: #000;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.cancel-btn {
+  background-color: #9ca3af;
+}
+
+.cancel-btn:hover {
+  background-color: #36383d;
+}
+
+#addBtn:hover {
+  background-color: #0fe907;
+}
